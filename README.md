@@ -83,3 +83,5 @@ If you don’t want to use Git yet, you can simply download the files.
 ✅ **Tip:** If you’re new to Git, start with the ZIP download.  
 But as you get more comfortable, try cloning with Git — it will make your workflow much smoother!
 
+
+[![Netlify Status](https://api.netlify.com/api/v1/badges/8ecea522-e979-408f-8961-ab80cbf4d31c/deploy-status)](https://app.netlify.com/projects/js-acme-blogs-yx0e/deploys)
