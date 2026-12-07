@@ -116,7 +116,7 @@ function toggleCommentButton(postId){
 //    f. Return the parentElement.
 
 function deleteChildElements(parentElement){
-    if(!parentElement?.tagName) return;
+    if(!parentElement || !parentElement.tagName) return;
 
     let child = parentElement.lastElementChild;
 
@@ -143,7 +143,7 @@ function deleteChildElements(parentElement){
 function addButtonListeners(){
     const postButtons = document.querySelectorAll("main button");
 
-    if(postButtons?.length){
+    if(postButtons.length > 0){
         for(const commentButton of postButtons){
             const postId = commentButton.dataset.postId;
 
@@ -468,7 +468,7 @@ async function displayPosts(posts){
 //     h. Return an array containing section and button.
 
 function toggleComments(event, postId){
-    if(!event?.target || !postId) return;
+    if(!event || !event.target || !postId) return;
 
     event.target.listener = true;
 
